@@ -65,7 +65,7 @@ ollama pull qwen2.5:3b
 ### 3. 저장소 클론 및 패키지 설치
 
 ```bash
-git clone https://github.com/<your-username>/seongbuk_kg_rag.git
+git clone https://github.com/gabindata/seongbuk_kg_rag.git
 cd seongbuk_kg_rag
 
 pip install -r requirements.txt
