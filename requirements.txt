@@ -1,0 +1,25 @@
+# 핵심 의존성
+transformers>=4.40.0
+torch>=2.1.0
+sentencepiece
+
+# 웹 검색 (Tavily)
+tavily-python
+
+# 환경 변수
+python-dotenv
+
+# 유틸리티
+requests
+tqdm
+
+# 평가
+rouge-score
+bert-score
+pandas
+
+# 웹 인터페이스
+streamlit>=1.35.0
+
+# KG 시각화
+pyvis>=0.3.2
